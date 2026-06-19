@@ -74,8 +74,8 @@ export default function AdminPanel() {
     <main className="min-h-screen bg-[#0a0a0a] flex items-center justify-center px-4">
       <div className="w-full max-w-sm">
         <div className="flex justify-center mb-8">
-          <div className="w-24 h-24 overflow-hidden flex items-center justify-center" style={{ mixBlendMode: "screen" }}>
-            <Image src="/logo.png" alt="El Barullo" width={130} height={130} className="object-contain scale-[1.22]" style={{ filter: "contrast(2) brightness(0.85) saturate(1.4)" }} />
+          <div className="flex items-center justify-center">
+            <Image src="/logo.png" alt="El Barullo" width={150} height={150} className="h-28 w-auto object-contain" />
           </div>
         </div>
         <div className="bg-[#141414] border border-white/10 rounded-2xl p-8">
@@ -105,8 +105,8 @@ export default function AdminPanel() {
       {/* Top bar */}
       <header className="sticky top-0 z-50 bg-[#0f0f0f] border-b border-white/10 px-6 py-3 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 overflow-hidden" style={{ mixBlendMode: "screen" }}>
-            <Image src="/logo.png" alt="El Barullo" width={50} height={50} className="object-contain scale-[1.22]" style={{ filter: "contrast(2) brightness(0.85) saturate(1.4)" }} />
+          <div className="flex items-center">
+            <Image src="/logo.png" alt="El Barullo" width={48} height={48} className="h-11 w-auto object-contain" />
           </div>
           <div>
             <p className="text-sm font-black text-white">El Barullo</p>

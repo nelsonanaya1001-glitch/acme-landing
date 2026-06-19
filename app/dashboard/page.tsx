@@ -15,8 +15,8 @@ export default function Dashboard() {
 
       {/* Top bar */}
       <nav className="bg-[#0f0f0f] px-6 py-4 flex items-center justify-between">
-        <div className="w-20 h-20 overflow-hidden flex items-center justify-center" style={{ mixBlendMode: "screen" }}>
-          <Image src="/logo.png" alt="El Barullo" width={110} height={110} className="object-contain scale-[1.22]" style={{ filter: "contrast(2) brightness(0.85) saturate(1.4)" }} />
+        <div className="flex items-center">
+          <Image src="/logo.png" alt="El Barullo" width={130} height={88} className="h-20 w-auto object-contain" />
         </div>
         <div className="flex items-center gap-4">
           <span className="text-white/40 text-sm hidden md:block">Client Portal</span>

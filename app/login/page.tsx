@@ -33,8 +33,8 @@ export default function LoginPage() {
       <div className="w-full max-w-md">
         {/* Logo */}
         <div className="flex justify-center mb-8">
-          <div className="w-28 h-28 overflow-hidden flex items-center justify-center" style={{ mixBlendMode: "screen" }}>
-            <Image src="/logo.png" alt="El Barullo" width={140} height={140} className="object-contain scale-[1.22]" style={{ filter: "contrast(2) brightness(0.85) saturate(1.4)" }} />
+          <div className="flex items-center justify-center">
+            <Image src="/logo.png" alt="El Barullo" width={160} height={160} className="h-32 w-auto object-contain" />
           </div>
         </div>
 

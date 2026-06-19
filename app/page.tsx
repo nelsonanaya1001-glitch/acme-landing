@@ -89,7 +89,7 @@ function HeroSection() {
     return () => clearInterval(t);
   }, []);
   return (
-    <section className="relative min-h-screen flex items-end pb-20 pt-28 px-6 md:px-16 overflow-hidden bg-[#0f0f0f]">
+    <section className="relative min-h-screen flex items-end pb-20 pt-32 md:pt-40 px-6 md:px-16 overflow-hidden bg-[#0f0f0f]">
       {heroSlides.map((src, i) => (
         <div key={src} className="absolute inset-0 transition-opacity duration-1000" style={{ opacity: i === slide ? 1 : 0 }}>
           <Image src={src} alt="" fill className="object-cover opacity-50" sizes="100vw" priority={i === 0} />
@@ -246,9 +246,9 @@ export default function Home() {
 
       {/* ── NAV ── minimal, logo left, links right */}
       <nav className="fixed top-0 w-full z-50 bg-[#0f0f0f]/95 backdrop-blur border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-5 md:px-6 h-16 md:h-20 flex items-center justify-between gap-3">
-          <div className="flex items-center shrink-0" style={{ mixBlendMode: "screen" }}>
-            <Image src="/logo.png" alt="El Barullo" width={200} height={80} className="h-12 md:h-16 w-auto object-contain" style={{ filter: "contrast(2) brightness(0.85) saturate(1.4)" }} priority />
+        <div className="max-w-7xl mx-auto px-5 md:px-6 h-20 md:h-28 flex items-center justify-between gap-3">
+          <div className="flex items-center shrink-0">
+            <Image src="/logo.png" alt="El Barullo" width={260} height={104} className="h-16 md:h-24 w-auto object-contain" priority />
           </div>
           <div className="hidden md:flex items-center gap-1 bg-white/10 rounded-full px-2 py-1">
             {["Products","About","Brands","Logistics","FAQ"].map(l => (
@@ -381,8 +381,8 @@ export default function Home() {
       {/* ── FOOTER ── */}
       <footer className="bg-[#0f0f0f] border-t border-white/10 py-10 px-6">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6 text-sm text-white/30">
-          <div className="w-14 h-14 overflow-hidden flex items-center justify-center" style={{ mixBlendMode: "screen" }}>
-            <Image src="/logo.png" alt="El Barullo" width={80} height={80} className="object-contain scale-[1.22]" style={{ filter: "contrast(2) brightness(0.85) saturate(1.4)" }} />
+          <div className="flex items-center">
+            <Image src="/logo.png" alt="El Barullo" width={120} height={56} className="h-14 w-auto object-contain" />
           </div>
           <div className="flex flex-wrap justify-center gap-6">
             {["Products","About","Brands","Logistics","FAQ"].map(l => (

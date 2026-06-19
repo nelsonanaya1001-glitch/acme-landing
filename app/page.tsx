@@ -89,7 +89,7 @@ function HeroSection() {
     return () => clearInterval(t);
   }, []);
   return (
-    <section className="relative min-h-screen flex items-end pb-16 px-8 md:px-16 overflow-hidden bg-[#0f0f0f]">
+    <section className="relative min-h-screen flex items-end pb-20 pt-28 px-6 md:px-16 overflow-hidden bg-[#0f0f0f]">
       {heroSlides.map((src, i) => (
         <div key={src} className="absolute inset-0 transition-opacity duration-1000" style={{ opacity: i === slide ? 1 : 0 }}>
           <Image src={src} alt="" fill className="object-cover opacity-50" sizes="100vw" priority={i === 0} />
@@ -97,19 +97,19 @@ function HeroSection() {
       ))}
       <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/70 to-black/40" />
       <div className="relative max-w-3xl">
-        <h1 className="text-6xl md:text-8xl font-bold text-white leading-none mb-6 uppercase" style={{ fontFamily: "var(--font-oswald)" }}>
+        <h1 className="text-4xl sm:text-5xl md:text-8xl font-bold text-white leading-[1.05] md:leading-none mb-6 uppercase" style={{ fontFamily: "var(--font-oswald)" }}>
           Premium Products.<br /><span className="text-red-500">Wholesale Prices.</span><br />Delivered Fast.
         </h1>
-        <p className="text-white/50 text-lg md:text-xl max-w-xl leading-relaxed mb-10">
+        <p className="text-white/50 text-base md:text-xl max-w-xl leading-relaxed mb-8 md:mb-10">
           Thousands of in-demand consumer products available at wholesale — backed by nationwide warehousing, real-time inventory, and fast reliable fulfillment.
         </p>
-        <div className="flex flex-wrap gap-4">
-          <a href="#contact" className="px-8 py-4 rounded bg-red-600 hover:bg-red-700 transition-colors font-bold text-white text-lg">Contact Us</a>
-          <a href="#products" className="px-8 py-4 rounded border border-white/30 hover:border-white/60 hover:bg-white/5 transition-colors font-semibold text-white/70 text-lg">Browse Products</a>
+        <div className="flex flex-wrap gap-3 md:gap-4">
+          <a href="#contact" className="px-6 md:px-8 py-3.5 md:py-4 rounded bg-red-600 hover:bg-red-700 transition-colors font-bold text-white text-base md:text-lg">Contact Us</a>
+          <a href="#products" className="px-6 md:px-8 py-3.5 md:py-4 rounded border border-white/30 hover:border-white/60 hover:bg-white/5 transition-colors font-semibold text-white/70 text-base md:text-lg">Browse Products</a>
         </div>
       </div>
-      {/* Dot indicators */}
-      <div className="absolute bottom-28 left-8 md:left-16 flex gap-2">
+      {/* Dot indicators — bottom-right so they never overlap the CTA buttons */}
+      <div className="absolute bottom-6 right-6 md:right-16 flex gap-2">
         {heroSlides.map((_, i) => (
           <button key={i} onClick={() => setSlide(i)}
             className={`h-1 rounded-full transition-all ${i === slide ? "w-8 bg-red-500" : "w-3 bg-white/30"}`} />
@@ -245,17 +245,17 @@ export default function Home() {
     <main className="min-h-screen bg-white text-slate-800 font-sans">
 
       {/* ── NAV ── minimal, logo left, links right */}
-      <nav className="fixed top-0 w-full z-50 bg-[#0f0f0f] border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-          <div className="w-24 h-24 overflow-hidden flex items-center justify-center" style={{ mixBlendMode: "screen" }}>
-            <Image src="/logo.png" alt="El Barullo" width={130} height={130} className="object-contain scale-[1.22]" style={{ filter: "contrast(2) brightness(0.85) saturate(1.4)" }} />
+      <nav className="fixed top-0 w-full z-50 bg-[#0f0f0f]/95 backdrop-blur border-b border-white/10">
+        <div className="max-w-7xl mx-auto px-5 md:px-6 h-16 md:h-20 flex items-center justify-between gap-3">
+          <div className="flex items-center shrink-0" style={{ mixBlendMode: "screen" }}>
+            <Image src="/logo.png" alt="El Barullo" width={200} height={80} className="h-12 md:h-16 w-auto object-contain" style={{ filter: "contrast(2) brightness(0.85) saturate(1.4)" }} priority />
           </div>
           <div className="hidden md:flex items-center gap-1 bg-white/10 rounded-full px-2 py-1">
             {["Products","About","Brands","Logistics","FAQ"].map(l => (
               <a key={l} href={`#${l.toLowerCase()}`} className="px-4 py-1.5 rounded-full text-sm text-white/60 hover:text-white hover:bg-white/10 transition-all">{l}</a>
             ))}
           </div>
-          <a href="#contact" className="text-sm px-5 py-2.5 rounded-full bg-red-600 hover:bg-red-700 transition-colors font-semibold text-white">Contact Us</a>
+          <a href="#contact" className="text-xs md:text-sm px-4 md:px-5 py-2 md:py-2.5 rounded-full bg-red-600 hover:bg-red-700 transition-colors font-semibold text-white shrink-0 whitespace-nowrap">Contact Us</a>
         </div>
       </nav>
 
